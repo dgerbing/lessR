@@ -1,0 +1,35 @@
+# R-package build artifacts
+*.Rcheck/
+*.tar.gz
+*.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
+*.Ruserdata
+src/*.o
+src/*.so
+src/*.dll
+
+# vignettes intermediates
+vignettes/*.html
+vignettes/*.pdf
+vignettes/*_cache/
+vignettes/*_files/
+
+# pkgdown sites
+docs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+*~
+
+# Project-local
+.Rproj.user/
+
+# Claude Code local-only settings
+.claude/
